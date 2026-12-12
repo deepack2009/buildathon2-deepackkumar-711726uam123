@@ -42,7 +42,7 @@ while running:
         missed += 1
         ball.topleft = (random.randint(0, WIDTH - 30), 0)
 
-    # DRAW
+    
     screen.fill((20, 20, 35))
     pygame.draw.rect(screen, (0, 200, 255), paddle, border_radius=6)
     pygame.draw.ellipse(screen, (255, 200, 0), ball)
